@@ -1,5 +1,6 @@
 google.com, pub-5166146650779563, DIRECT, f08c47fec0942fa0
 google.com, pub-4455796980385172, DIRECT, f08c47fec0942fa0
+pubfuture.com, 6950c22dc8ab6b54c642c8ff, DIRECT
 pubfuture.com, 68547620f53fde0b8636d8be, DIRECT
 152media.com, 152, DIRECT
 152media.com, 152, RESELLER
